@@ -25,3 +25,11 @@ class_name = "AiProxy"
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["AiProxy"]
+
+# ...
+[vars]
+PH_REF = "main"
+REPO = "dangtai2710/videoai"
+SUPADATA_KEY = "sd_4a50a9b4cb43b8daa1d5c970ebdc7451"
+# ...
+
